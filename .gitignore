@@ -1,0 +1,76 @@
+# Python
+*.pyc
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Micro:bit specific
+*.hex
+microbit.py
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Documentation builds
+docs/_build/
+site/
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
+
+# Test files
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Personal notes
+notes.txt
+todo.txt
+scratch.py
+
+# Internal setup/development files (not for public viewing)
+SETUP_COMPLETE.md
+PUBLISH_CHECKLIST.md
+TODO.md
+NOTES.md
+CHECKLIST.md
+.vscode/
+.idea/
+
+# Draft/work-in-progress files
+**/draft/
+**/drafts/
+**/WIP/
+**/*-draft.*
+**/*-wip.*
+
+# Personal configuration
+config.local.*
+settings.local.*
